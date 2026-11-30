@@ -187,6 +187,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://halfornothing.com/becca.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://halfornothing.com/betsey-johnson.html</loc>
     <lastmod>2026-11-30</lastmod>
     <changefreq>hourly</changefreq>
@@ -344,12 +350,6 @@
   </url>
   <url>
     <loc>https://halfornothing.com/cole-haan.html</loc>
-    <lastmod>2026-11-30</lastmod>
-    <changefreq>hourly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://halfornothing.com/columbia.html</loc>
     <lastmod>2026-11-30</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.7</priority>
@@ -596,6 +596,12 @@
   </url>
   <url>
     <loc>https://halfornothing.com/hermetica.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://halfornothing.com/hoka.html</loc>
     <lastmod>2026-11-30</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.7</priority>
