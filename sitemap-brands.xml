@@ -541,6 +541,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://halfornothing.com/free-people.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://halfornothing.com/french-avenue.html</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>hourly</changefreq>
@@ -770,12 +776,6 @@
   </url>
   <url>
     <loc>https://halfornothing.com/kenneth-cole.html</loc>
-    <lastmod>2026-12-01</lastmod>
-    <changefreq>hourly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://halfornothing.com/kensie.html</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.7</priority>
@@ -1387,12 +1387,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://halfornothing.com/tahari.html</loc>
-    <lastmod>2026-12-01</lastmod>
-    <changefreq>hourly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://halfornothing.com/tallia.html</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>hourly</changefreq>
@@ -1429,12 +1423,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://halfornothing.com/the-north-face.html</loc>
-    <lastmod>2026-12-01</lastmod>
-    <changefreq>hourly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://halfornothing.com/theory.html</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>hourly</changefreq>
@@ -1447,13 +1435,19 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://halfornothing.com/tissot.html</loc>
+    <loc>https://halfornothing.com/thomas-kosmala.html</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://halfornothing.com/titleist.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://halfornothing.com/tiziana-terenzi.html</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.7</priority>
