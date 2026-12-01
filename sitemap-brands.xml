@@ -109,12 +109,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://halfornothing.com/antonio-maurizi.html</loc>
-    <lastmod>2026-12-01</lastmod>
-    <changefreq>hourly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://halfornothing.com/apple.html</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>hourly</changefreq>
@@ -434,6 +428,12 @@
   </url>
   <url>
     <loc>https://halfornothing.com/dumont.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://halfornothing.com/eddie-bauer.html</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.7</priority>
@@ -794,12 +794,6 @@
   </url>
   <url>
     <loc>https://halfornothing.com/kenneth-cole.html</loc>
-    <lastmod>2026-12-01</lastmod>
-    <changefreq>hourly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://halfornothing.com/kensie.html</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.7</priority>
@@ -1616,6 +1610,12 @@
   </url>
   <url>
     <loc>https://halfornothing.com/xscape.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://halfornothing.com/ysl-saint-laurent.html</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.7</priority>
