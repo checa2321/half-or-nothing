@@ -204,4 +204,7 @@ if(grid){
  tb.forEach(function(b){b.addEventListener('click',function(){var c=b.getAttribute('data-jtopic'),k=0;sc.forEach(function(x){var m=c==='all'||x.getAttribute('data-topic')===c;x.hidden=!m;if(m)k++});setOn(tb,b);ge.hidden=k>0;t.scrollTo({left:0,behavior:'auto'});upd()})});
  p.addEventListener('click',function(){t.scrollBy({left:-(t.clientWidth+18)});setTimeout(upd,600)});n.addEventListener('click',function(){t.scrollBy({left:t.clientWidth+18});setTimeout(upd,600)});
  t.addEventListener('scroll',upd,{passive:true});addEventListener('resize',upd);upd()})();
+/* Shop the Look: pointing at a piece on the board lights its row in "In this look", and the other way round */
+$$('.look').forEach(function(l){function hl(n,on){$$('[data-n="'+n+'"]',l).forEach(function(x){x.classList.toggle('hl',on)})}
+ $$('[data-n]',l).forEach(function(x){var n=x.getAttribute('data-n');['mouseenter','focusin'].forEach(function(e){x.addEventListener(e,function(){hl(n,true)})});['mouseleave','focusout'].forEach(function(e){x.addEventListener(e,function(){hl(n,false)})})})});
 })();
