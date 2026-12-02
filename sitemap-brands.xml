@@ -475,12 +475,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://halfornothing.com/elizabeth-arden.html</loc>
-    <lastmod>2026-12-02</lastmod>
-    <changefreq>hourly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://halfornothing.com/elizabeth-taylor.html</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>hourly</changefreq>
@@ -697,6 +691,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://halfornothing.com/j-crew.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://halfornothing.com/jaanuu.html</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>hourly</changefreq>
@@ -758,7 +758,7 @@
   </url>
   <url>
     <loc>https://halfornothing.com/juliette-has-a-gun.html</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -884,7 +884,7 @@
   </url>
   <url>
     <loc>https://halfornothing.com/liquides.html</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1255,6 +1255,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://halfornothing.com/rayhaan.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://halfornothing.com/rebecca-minkoff.html</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>hourly</changefreq>
@@ -1610,12 +1616,6 @@
   </url>
   <url>
     <loc>https://halfornothing.com/xscape.html</loc>
-    <lastmod>2026-12-02</lastmod>
-    <changefreq>hourly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://halfornothing.com/ysl-saint-laurent.html</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.7</priority>
