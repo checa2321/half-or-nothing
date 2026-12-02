@@ -207,4 +207,15 @@ if(grid){
 /* Shop the Look: pointing at a piece on the board lights its row in "In this look", and the other way round */
 $$('.look').forEach(function(l){function hl(n,on){$$('[data-n="'+n+'"]',l).forEach(function(x){x.classList.toggle('hl',on)})}
  $$('[data-n]',l).forEach(function(x){var n=x.getAttribute('data-n');['mouseenter','focusin'].forEach(function(e){x.addEventListener(e,function(){hl(n,true)})});['mouseleave','focusout'].forEach(function(e){x.addEventListener(e,function(){hl(n,false)})})})});
+/* Try the Look: gallery > look > piece, driven by the URL hash (#slug, #slug/n) so Back and shared links work */
+(function(){var app=$('#tl-app');if(!app)return;var gal=$('#tl-gallery'),lookEls=$$('.tl-look',app);
+ function show(){var p=decodeURIComponent(location.hash.slice(1)).split('/'),slug=p[0],n=p[1],look=slug&&$('#tl-'+slug);
+  if(!look||!look.classList.contains('tl-look')){look=null;n=null}
+  if(gal)gal.hidden=!!look;
+  lookEls.forEach(function(l){l.hidden=l!==look;$$('.tl-piece',l).forEach(function(pc){pc.hidden=!(l===look&&n&&pc.getAttribute('data-n')===n)})});
+  if(location.hash&&app.getBoundingClientRect().top<0)app.scrollIntoView({behavior:'smooth',block:'start'})}
+ addEventListener('hashchange',show);show();
+ lookEls.forEach(function(l){function hl(n,on){$$('.tl-dot[data-n="'+n+'"],.tl-list li[data-n="'+n+'"]',l).forEach(function(x){x.classList.toggle('hl',on)})}
+  $$('.tl-dot,.tl-list li',l).forEach(function(x){var n=x.getAttribute('data-n');['mouseenter','focusin'].forEach(function(e){x.addEventListener(e,function(){hl(n,true)})});['mouseleave','focusout'].forEach(function(e){x.addEventListener(e,function(){hl(n,false)})})})});
+ addEventListener('keydown',function(e){if(e.key==='Escape'&&location.hash){var p=location.hash.slice(1).split('/');location.hash=p.length>1?p[0]:''}})})();
 })();
