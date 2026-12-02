@@ -193,12 +193,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://halfornothing.com/beats.html</loc>
-    <lastmod>2026-12-02</lastmod>
-    <changefreq>hourly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://halfornothing.com/bebe.html</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>hourly</changefreq>
@@ -475,6 +469,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://halfornothing.com/elizabeth-arden.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://halfornothing.com/elizabeth-taylor.html</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>hourly</changefreq>
@@ -662,12 +662,6 @@
   </url>
   <url>
     <loc>https://halfornothing.com/hugo-boss.html</loc>
-    <lastmod>2026-12-02</lastmod>
-    <changefreq>hourly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://halfornothing.com/invicta.html</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.7</priority>
@@ -1387,12 +1381,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://halfornothing.com/solid-striped.html</loc>
-    <lastmod>2026-12-02</lastmod>
-    <changefreq>hourly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://halfornothing.com/spenco.html</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>hourly</changefreq>
@@ -1400,6 +1388,12 @@
   </url>
   <url>
     <loc>https://halfornothing.com/stella-mccartney.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://halfornothing.com/sterilite.html</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.7</priority>
@@ -1472,12 +1466,6 @@
   </url>
   <url>
     <loc>https://halfornothing.com/thierry.html</loc>
-    <lastmod>2026-12-02</lastmod>
-    <changefreq>hourly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://halfornothing.com/tissot.html</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.7</priority>
