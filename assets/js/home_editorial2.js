@@ -218,4 +218,16 @@ $$('.look').forEach(function(l){function hl(n,on){$$('[data-n="'+n+'"]',l).forEa
  lookEls.forEach(function(l){function hl(n,on){$$('.tl-dot[data-n="'+n+'"],.tl-list li[data-n="'+n+'"]',l).forEach(function(x){x.classList.toggle('hl',on)})}
   $$('.tl-dot,.tl-list li',l).forEach(function(x){var n=x.getAttribute('data-n');['mouseenter','focusin'].forEach(function(e){x.addEventListener(e,function(){hl(n,true)})});['mouseleave','focusout'].forEach(function(e){x.addEventListener(e,function(){hl(n,false)})})})});
  addEventListener('keydown',function(e){if(e.key==='Escape'&&location.hash){var p=location.hash.slice(1).split('/');location.hash=p.length>1?p[0]:''}})})();
+/* Try the Look extras: "Spin a look" lights the models one by one, slowing down, then opens the winner;
+   "Print the receipt" prints the look as a till slip (re-cloned on each open so the print animation replays) */
+(function(){var b=$('#tl-spin'),row=$('.tl-row');if(!b||!row)return;var figs=$$('.tl-fig',row);
+ b.addEventListener('click',function(){if(figs.length<2)return;var win=Math.floor(Math.random()*figs.length),
+  reduce=matchMedia('(prefers-reduced-motion: reduce)').matches,steps=reduce?0:figs.length*3+win,i=0,d=60;
+  figs.forEach(function(f){f.classList.remove('spin-win')});b.disabled=true;row.classList.add('spinning');
+  (function tick(){figs.forEach(function(f,k){f.classList.toggle('spin-on',k===i%figs.length)});
+   if(i>=steps){row.classList.remove('spinning');figs[win].classList.remove('spin-on');figs[win].classList.add('spin-win');
+    setTimeout(function(){b.disabled=false;location.hash=figs[win].getAttribute('data-look')},reduce?0:700);return}
+   i++;d=Math.min(d*1.12,320);setTimeout(tick,d)})()})})();
+$$('.tl-rcpt-btn').forEach(function(btn){btn.addEventListener('click',function(){var r=btn.nextElementSibling,open=r.hidden;
+ if(open){var c=r.cloneNode(true);r.replaceWith(c);r=c}r.hidden=!open;btn.setAttribute('aria-expanded',String(open));btn.textContent=open?'Hide the receipt':'Print the receipt'})});
 })();
