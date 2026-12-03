@@ -469,6 +469,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://halfornothing.com/elizabeth-arden.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://halfornothing.com/elizabeth-taylor.html</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>hourly</changefreq>
@@ -1352,6 +1358,12 @@
   </url>
   <url>
     <loc>https://halfornothing.com/srixon.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://halfornothing.com/stella-mccartney.html</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.7</priority>
