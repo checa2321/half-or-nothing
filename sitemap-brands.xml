@@ -74,7 +74,7 @@
   </url>
   <url>
     <loc>https://halfornothing.com/alexandre-j.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1165,6 +1165,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://halfornothing.com/persol.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://halfornothing.com/pfister.html</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>hourly</changefreq>
@@ -1202,6 +1208,12 @@
   </url>
   <url>
     <loc>https://halfornothing.com/puma.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://halfornothing.com/quiksilver.html</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.7</priority>
@@ -1424,7 +1436,7 @@
   </url>
   <url>
     <loc>https://halfornothing.com/thameen.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1442,12 +1454,6 @@
   </url>
   <url>
     <loc>https://halfornothing.com/thierry.html</loc>
-    <lastmod>2026-12-03</lastmod>
-    <changefreq>hourly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://halfornothing.com/tissot.html</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.7</priority>
