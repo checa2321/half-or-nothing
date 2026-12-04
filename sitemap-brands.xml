@@ -121,12 +121,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://halfornothing.com/apple.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>hourly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://halfornothing.com/arabiyat-prestige.html</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>hourly</changefreq>
@@ -446,6 +440,12 @@
   </url>
   <url>
     <loc>https://halfornothing.com/dr-scholl-s.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://halfornothing.com/draper.html</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.7</priority>
@@ -1292,12 +1292,6 @@
   </url>
   <url>
     <loc>https://halfornothing.com/retrofete.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>hourly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://halfornothing.com/retrof-te.html</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.7</priority>
