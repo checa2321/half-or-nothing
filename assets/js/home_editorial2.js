@@ -211,8 +211,7 @@ $$('.look').forEach(function(l){function hl(n,on){$$('[data-n="'+n+'"]',l).forEa
 (function(){var app=$('#tl-app');if(!app)return;var gal=$('#tl-gallery'),lookEls=$$('.tl-look',app);
  function show(){var p=decodeURIComponent(location.hash.slice(1)).split('/'),slug=p[0],n=p[1],look=slug&&$('#tl-'+slug);
   if(!look||!look.classList.contains('tl-look')){look=null;n=null}
-  var build=slug==='build',bEl=$('#tl-build');if(bEl)bEl.hidden=!build;
-  if(gal)gal.hidden=!!look||build;
+  if(gal)gal.hidden=!!look;
   lookEls.forEach(function(l){l.hidden=l!==look;$$('.tl-piece',l).forEach(function(pc){pc.hidden=!(l===look&&n&&pc.getAttribute('data-n')===n)})});
   if(location.hash&&app.getBoundingClientRect().top<0)app.scrollIntoView({behavior:'smooth',block:'start'})}
  addEventListener('hashchange',show);show();
@@ -231,77 +230,4 @@ $$('.look').forEach(function(l){function hl(n,on){$$('[data-n="'+n+'"]',l).forEa
    i++;d=Math.min(d*1.12,320);setTimeout(tick,d)})()})})();
 $$('.tl-rcpt-btn').forEach(function(btn){btn.addEventListener('click',function(){var r=btn.nextElementSibling,open=r.hidden;
  if(open){var c=r.cloneNode(true);r.replaceWith(c);r=c}r.hidden=!open;btn.setAttribute('aria-expanded',String(open));btn.textContent=open?'Hide the receipt':'Print the receipt'})});
-/* Try the Look: "Build your own" (Che, 2026-12-02). The shopper picks real pieces and they are laid over a mannequin
-   (#build/w/<who>) or an empty room (#build/r/<room>); the picks ride in the hash (#build/w/women/ASIN,ASIN) so a
-   look can be shared. Data: #tb-data (try_look_page._builder). One piece per body slot; a dress or set clears top and
-   bottom and the other way round. Rooms fill their spots in order. */
-(function(){var el=$('#tl-build'),raw=$('#tb-data');if(!el||!raw)return;var D=JSON.parse(raw.textContent),by={};
- D.items.forEach(function(it){by[it.a]=it});
- // [centerX, centerY, width, height] in % of the stage; z = stacking order on the figure
- var ZONES={hat:[50,7,20,10,6],glasses:[50,11,15,7,7],jewelry:[50,22,11,9,6],dress:[50,44,38,46,1],bottom:[50,64,30,36,1],
-  top:[50,32,34,22,2],outer:[50,34,42,28,3],shoes:[50,92,30,11,4],bag:[76,52,24,22,5],watch:[31,50,10,7,6],gloves:[69,54,12,10,6]};
- // room spots [centerX, centerY, width, height, type] measured on try_look/backdrops/room-*.webp; a piece goes to the
- // first free spot of its own type (TYPE below), else to any free spot
- var SPOTS={living:[[45,30,20,24,'wall'],[45,7,16,12,'ceiling'],[66,70,12,12,'table'],[76,68,9,10,'table'],[36,61,12,11,'sofa'],[16,86,22,16,'floor'],[90,70,14,26,'floor']],
-  kitchen:[[15,54,13,16,'table'],[30,54,13,16,'table'],[45,54,13,16,'table'],[60,54,13,16,'table'],[73,54,11,16,'table'],[40,26,16,18,'wall'],[45,6,16,10,'ceiling']],
-  bedroom:[[50,66,32,20,'bed'],[23,59,9,11,'table'],[50,32,22,22,'wall'],[72,88,18,14,'floor'],[50,6,14,10,'ceiling'],[36,62,10,10,'sofa']],
-  terrace:[[12,55,12,14,'table'],[50,77,22,24,'floor'],[55,13,44,14,'ceiling'],[80,79,16,22,'floor'],[62,56,14,12,'wall'],[24,56,9,10,'table']],
-  bathroom:[[20,56,10,12,'table'],[40,38,14,18,'wall'],[70,44,12,16,'wall'],[50,88,20,12,'floor'],[28,8,14,10,'ceiling'],[12,56,8,10,'table']]};
- var TYPE=[['ceiling',/flush mount|ceiling|pendant|vanity light|string lights|outdoor.*lights?|tree lights|led strip|christmas lights/i],
-  ['wall',/wreath|curtain|mirror|clock|towel ring|towel hook|showerhead|\bbows\b|garland|wall/i],
-  ['bed',/coverlet|quilt|comforter|sheet set|bed pillow|platform bed|mattress/i],['sofa',/pillow cover|throw blanket|pillow/i],
-  ['floor',/\brug\b|side table|heater|umbrella|planter|\bbed\b/i]];
- function typeOf(t){for(var k=0;k<TYPE.length;k++)if(TYPE[k][1].test(t))return TYPE[k][0];return 'table'}
- function place(){var used={},out={};pick.forEach(function(a){var sp=SPOTS[sub],t=typeOf(by[a].t),k=-1;
-   for(var q=0;q<sp.length;q++)if(!used[q]&&sp[q][4]===t){k=q;break}
-   if(k<0)for(q=0;q<sp.length;q++)if(!used[q]){k=q;break}
-   if(k>-1){used[k]=1;out[a]=sp[k]}});return out}
- var mode='w',sub='women',slot='all',pick=[],
-  who=$('#tb-who'),slots=$('#tb-slots'),grid=$('#tb-items'),layer=$('#tb-layer'),bg=$('#tb-bg'),list=$('#tb-list');
- function money(v){return '$'+v.toFixed(2)}
- function esc(s){return String(s).replace(/[&<>"']/g,function(c){return '&#'+c.charCodeAt(0)+';'})}
- function pool(){return D.items.filter(function(it){return mode==='w'?it.k==='wear'&&(it.g===sub||(it.g==='all'&&sub!=='kids')):it.k==='home'&&it.s===sub})}
- function chips(box,rows,cur,attr){box.innerHTML=rows.map(function(r){return "<button type='button' "+attr+"='"+r[0]+"' aria-pressed='"+(r[0]===cur)+"'"+(r[0]===cur?" class='on'":"")+">"+esc(r[1])+"</button>"}).join('')}
- function hash(){location.replace('#build/'+mode+'/'+sub+(pick.length?'/'+pick.join(','):''))}
- function read(){var p=decodeURIComponent(location.hash.slice(1)).split('/');if(p[0]!=='build')return false;
-  mode=p[1]==='r'?'r':'w';var subs=mode==='w'?D.who:D.rooms;sub=subs.some(function(r){return r[0]===p[2]})?p[2]:subs[0][0];
-  pick=(p[3]||'').split(',').filter(function(a){return by[a]});return true}
- function add(a){var it=by[a],i=pick.indexOf(a);if(i>-1){pick.splice(i,1);hash();return}
-  if(mode==='w'){var clash=it.s==='dress'?['dress','top','bottom']:(it.s==='top'||it.s==='bottom')?[it.s,'dress']:[it.s];
-   pick=pick.filter(function(x){return clash.indexOf(by[x].s)<0})}
-  else if(pick.length>=SPOTS[sub].length){pick.shift()}
-  pick.push(a);hash()}
- function draw(){
-  $$('.tb-modes a',el).forEach(function(a){a.classList.toggle('on',a.getAttribute('data-mode')===mode)});
-  el.setAttribute('data-mode',mode);
-  chips(who,mode==='w'?D.who:D.rooms,sub,'data-sub');
-  var items=pool(),have={};items.forEach(function(it){have[it.s]=1});
-  var srows=mode==='w'?[['all','All']].concat(D.slots.filter(function(s){return have[s[0]]})):[];
-  if(slot!=='all'&&!have[slot])slot='all';chips(slots,srows,slot,'data-slot');slots.hidden=mode!=='w';
-  bg.src=D.bg+(mode==='w'?'mannequin-'+sub:'room-'+sub)+'.webp';
-  grid.innerHTML=items.filter(function(it){return slot==='all'||it.s===slot}).map(function(it){var on=pick.indexOf(it.a)>-1;
-   return "<button type='button' role='listitem' class='tb-it"+(on?" on":"")+"' data-a='"+it.a+"' aria-pressed='"+on+"' title='"+esc(it.t)+"'>"
-    +"<img src='"+esc(it.i)+"' alt='' loading='lazy'><span class='tb-p'>"+money(it.p)+"</span><span class='tb-o'>"+it.o+"%</span><span class='tb-t'>"+esc(it.t)+"</span></button>"}).join('')
-   ||"<p class='tb-none'>Nothing here right now. New picks land every day.</p>";
-  var spots=mode==='r'?place():{};
-  layer.innerHTML=pick.map(function(a){var it=by[a],z=mode==='w'?ZONES[it.s]:spots[a];if(!z)return '';
-   return "<button type='button' class='tb-piece' data-a='"+a+"' style='left:"+(z[0]-z[2]/2)+"%;top:"+(z[1]-z[3]/2)+"%;width:"+z[2]+"%;height:"+z[3]+"%;z-index:"+(z[4]||2)+"' aria-label='Remove "+esc(it.t)+"'><img src='"+esc(it.i)+"' alt=''></button>"}).join('');
-  $('#tb-empty').hidden=pick.length>0;
-  var tot=0,was=0;list.innerHTML=pick.map(function(a){var it=by[a];tot+=it.p;was+=it.w||it.p;
-   return "<li><span class='tl-th'><img src='"+esc(it.i)+"' alt=''></span><div class='tl-tx'><a href='"+esc(it.u)+"' target='_blank' rel='nofollow sponsored noopener'>"+esc(it.t)+"</a>"
-    +"<span class='price-row'><span class='now'>"+money(it.p)+"</span>"+(it.w?"<span class='was'>"+money(it.w)+"</span>":"")+"<span class='off'>"+it.o+"% off</span></span></div>"
-    +"<button type='button' class='tl-plus' data-a='"+a+"' aria-label='Remove'>&times;</button></li>"}).join('');
-  $('#tb-count').textContent=pick.length+(pick.length===1?' piece':' pieces');$('#tb-total').textContent=money(tot);
-  $('#tb-was').textContent=was>tot+.005?money(was):'';var keep=$('#tb-keep');keep.hidden=!(was>tot+.005);keep.textContent='You keep '+money(was-tot);
-  var cart=$('#tb-cart');cart.setAttribute('aria-disabled',String(!pick.length));
-  cart.href=pick.length?'https://www.amazon.com/gp/aws/cart/add.html?AssociateTag='+D.tag+'&'+pick.map(function(a,i){return 'ASIN.'+(i+1)+'='+a+'&Quantity.'+(i+1)+'=1'}).join('&'):'#'}
- who.addEventListener('click',function(e){var b=e.target.closest('[data-sub]');if(!b)return;sub=b.getAttribute('data-sub');pick=[];slot='all';hash()});
- slots.addEventListener('click',function(e){var b=e.target.closest('[data-slot]');if(!b)return;slot=b.getAttribute('data-slot');draw()});
- grid.addEventListener('click',function(e){var b=e.target.closest('[data-a]');if(b)add(b.getAttribute('data-a'))});
- layer.addEventListener('click',function(e){var b=e.target.closest('[data-a]');if(b)add(b.getAttribute('data-a'))});
- list.addEventListener('click',function(e){var b=e.target.closest('button[data-a]');if(b)add(b.getAttribute('data-a'))});
- $('#tb-cart').addEventListener('click',function(e){if(!pick.length)e.preventDefault()});
- $('#tb-reset').addEventListener('click',function(){pick=[];hash()});
- $('#tb-share').addEventListener('click',function(){var b=this,u=location.href;(navigator.clipboard?navigator.clipboard.writeText(u):Promise.reject()).then(function(){b.textContent='Link copied'},function(){prompt('Copy this link',u)});setTimeout(function(){b.textContent='Copy link to this look'},2000)});
- addEventListener('hashchange',function(){if(read())draw()});if(read())draw()})();
 })();
