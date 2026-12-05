@@ -457,12 +457,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://halfornothing.com/elizabeth-arden.html</loc>
-    <lastmod>2026-12-05</lastmod>
-    <changefreq>hourly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://halfornothing.com/elizabeth-taylor.html</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>hourly</changefreq>
@@ -644,12 +638,6 @@
   </url>
   <url>
     <loc>https://halfornothing.com/hugo-boss.html</loc>
-    <lastmod>2026-12-05</lastmod>
-    <changefreq>hourly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://halfornothing.com/invicta.html</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.7</priority>
@@ -859,12 +847,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://halfornothing.com/line-dot.html</loc>
-    <lastmod>2026-12-05</lastmod>
-    <changefreq>hourly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://halfornothing.com/liquides.html</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>hourly</changefreq>
@@ -943,7 +925,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://halfornothing.com/max-studio.html</loc>
+    <loc>https://halfornothing.com/max-mara.html</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.7</priority>
@@ -1369,6 +1351,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://halfornothing.com/sospiro.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://halfornothing.com/spenco.html</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>hourly</changefreq>
@@ -1466,12 +1454,6 @@
   </url>
   <url>
     <loc>https://halfornothing.com/titleist.html</loc>
-    <lastmod>2026-12-05</lastmod>
-    <changefreq>hourly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://halfornothing.com/tiziana-terenzi.html</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.7</priority>
@@ -1622,12 +1604,6 @@
   </url>
   <url>
     <loc>https://halfornothing.com/xscape.html</loc>
-    <lastmod>2026-12-05</lastmod>
-    <changefreq>hourly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://halfornothing.com/ysl-saint-laurent.html</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.7</priority>
