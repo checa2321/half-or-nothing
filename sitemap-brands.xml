@@ -601,12 +601,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://halfornothing.com/gretchen-scott.html</loc>
-    <lastmod>2026-12-05</lastmod>
-    <changefreq>hourly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://halfornothing.com/gritti.html</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>hourly</changefreq>
@@ -668,6 +662,12 @@
   </url>
   <url>
     <loc>https://halfornothing.com/hugo-boss.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://halfornothing.com/invicta.html</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.7</priority>
@@ -944,6 +944,12 @@
   </url>
   <url>
     <loc>https://halfornothing.com/marella.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://halfornothing.com/max-mara.html</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.7</priority>
@@ -1364,6 +1370,12 @@
   </url>
   <url>
     <loc>https://halfornothing.com/sharagano.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://halfornothing.com/shark.html</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.7</priority>
