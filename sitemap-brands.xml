@@ -212,7 +212,7 @@
   </url>
   <url>
     <loc>https://halfornothing.com/beverly-hills-polo-club.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -452,6 +452,12 @@
   </url>
   <url>
     <loc>https://halfornothing.com/elie.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://halfornothing.com/elizabeth-arden.html</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.7</priority>
@@ -919,12 +925,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://halfornothing.com/max-mara.html</loc>
-    <lastmod>2026-12-05</lastmod>
-    <changefreq>hourly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://halfornothing.com/mcm.html</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>hourly</changefreq>
@@ -1340,12 +1340,6 @@
   </url>
   <url>
     <loc>https://halfornothing.com/sharagano.html</loc>
-    <lastmod>2026-12-05</lastmod>
-    <changefreq>hourly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://halfornothing.com/shark.html</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.7</priority>
