@@ -67,12 +67,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://halfornothing.com/alexander-mcqueen.html</loc>
-    <lastmod>2026-12-06</lastmod>
-    <changefreq>hourly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://halfornothing.com/alexandre-j.html</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>hourly</changefreq>
@@ -369,12 +363,6 @@
   <url>
     <loc>https://halfornothing.com/columbia.html</loc>
     <lastmod>2026-12-06</lastmod>
-    <changefreq>hourly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://halfornothing.com/cosabella.html</loc>
-    <lastmod>2026-12-04</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -901,6 +889,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://halfornothing.com/max-mara.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://halfornothing.com/mcm.html</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>hourly</changefreq>
@@ -950,12 +944,6 @@
   </url>
   <url>
     <loc>https://halfornothing.com/miz-mooz.html</loc>
-    <lastmod>2026-12-06</lastmod>
-    <changefreq>hourly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://halfornothing.com/mizensir.html</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.7</priority>
@@ -1148,7 +1136,7 @@
   </url>
   <url>
     <loc>https://halfornothing.com/presonus.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1406,12 +1394,6 @@
   </url>
   <url>
     <loc>https://halfornothing.com/thierry.html</loc>
-    <lastmod>2026-12-06</lastmod>
-    <changefreq>hourly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://halfornothing.com/thomas-kosmala.html</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.7</priority>
