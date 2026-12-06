@@ -139,12 +139,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://halfornothing.com/auxbeam.html</loc>
-    <lastmod>2026-12-06</lastmod>
-    <changefreq>hourly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://halfornothing.com/avec.html</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>hourly</changefreq>
@@ -1400,7 +1394,7 @@
   </url>
   <url>
     <loc>https://halfornothing.com/the-kooples.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1412,12 +1406,6 @@
   </url>
   <url>
     <loc>https://halfornothing.com/thierry.html</loc>
-    <lastmod>2026-12-06</lastmod>
-    <changefreq>hourly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://halfornothing.com/thomas-kosmala.html</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.7</priority>
