@@ -271,6 +271,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://halfornothing.com/callaway.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://halfornothing.com/calvin-klein.html</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>hourly</changefreq>
@@ -333,12 +339,6 @@
   <url>
     <loc>https://halfornothing.com/chopard.html</loc>
     <lastmod>2026-12-06</lastmod>
-    <changefreq>hourly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://halfornothing.com/christian-louboutin.html</loc>
-    <lastmod>2026-12-05</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -913,12 +913,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://halfornothing.com/max-mara.html</loc>
-    <lastmod>2026-12-06</lastmod>
-    <changefreq>hourly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://halfornothing.com/mcm.html</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>hourly</changefreq>
@@ -1004,6 +998,12 @@
   </url>
   <url>
     <loc>https://halfornothing.com/moschino.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://halfornothing.com/movado.html</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.7</priority>
