@@ -577,12 +577,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://halfornothing.com/gritti.html</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>hourly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://halfornothing.com/gucci.html</loc>
     <lastmod>2026-12-07</lastmod>
     <changefreq>hourly</changefreq>
@@ -1333,6 +1327,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://halfornothing.com/simkhai.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://halfornothing.com/softwalk.html</loc>
     <lastmod>2026-12-07</lastmod>
     <changefreq>hourly</changefreq>
@@ -1448,12 +1448,6 @@
   </url>
   <url>
     <loc>https://halfornothing.com/titleist.html</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>hourly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://halfornothing.com/tiziana-terenzi.html</loc>
     <lastmod>2026-12-07</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.7</priority>
@@ -1610,6 +1604,12 @@
   </url>
   <url>
     <loc>https://halfornothing.com/zadig.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://halfornothing.com/zegna.html</loc>
     <lastmod>2026-12-07</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.7</priority>
