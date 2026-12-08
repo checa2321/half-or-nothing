@@ -67,6 +67,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://halfornothing.com/alexander-mcqueen.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://halfornothing.com/alexandre-j.html</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>hourly</changefreq>
@@ -206,18 +212,6 @@
   </url>
   <url>
     <loc>https://halfornothing.com/bharara.html</loc>
-    <lastmod>2026-12-08</lastmod>
-    <changefreq>hourly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://halfornothing.com/billabong.html</loc>
-    <lastmod>2026-12-08</lastmod>
-    <changefreq>hourly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://halfornothing.com/birkenstock.html</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.7</priority>
@@ -476,12 +470,6 @@
   </url>
   <url>
     <loc>https://halfornothing.com/fendi.html</loc>
-    <lastmod>2026-12-08</lastmod>
-    <changefreq>hourly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://halfornothing.com/fila.html</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.7</priority>
@@ -1346,6 +1334,12 @@
   </url>
   <url>
     <loc>https://halfornothing.com/swiss-arabian.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://halfornothing.com/tahari.html</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.7</priority>
