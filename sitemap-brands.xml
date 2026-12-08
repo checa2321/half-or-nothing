@@ -619,6 +619,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://halfornothing.com/homeyee.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://halfornothing.com/hugo-boss.html</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>hourly</changefreq>
@@ -1370,6 +1376,12 @@
   </url>
   <url>
     <loc>https://halfornothing.com/tazga.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://halfornothing.com/technical-pro.html</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.7</priority>
