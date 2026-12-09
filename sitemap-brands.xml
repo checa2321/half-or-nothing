@@ -91,12 +91,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://halfornothing.com/amouroud.html</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>hourly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://halfornothing.com/anfar.html</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>hourly</changefreq>
@@ -313,6 +307,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://halfornothing.com/celestion.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://halfornothing.com/celine.html</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>hourly</changefreq>
@@ -487,12 +487,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://halfornothing.com/fendi.html</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>hourly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://halfornothing.com/fila.html</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>hourly</changefreq>
@@ -560,12 +554,6 @@
   </url>
   <url>
     <loc>https://halfornothing.com/givenchy.html</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>hourly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://halfornothing.com/gritti.html</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.7</priority>
@@ -967,12 +955,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://halfornothing.com/miu-miu.html</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>hourly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://halfornothing.com/miz-mooz.html</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>hourly</changefreq>
@@ -1058,6 +1040,12 @@
   </url>
   <url>
     <loc>https://halfornothing.com/oakley.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://halfornothing.com/off-white.html</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.7</priority>
