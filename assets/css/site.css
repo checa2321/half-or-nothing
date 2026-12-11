@@ -4726,11 +4726,12 @@ html:has(.si-root),html:has(.si-root) body{overflow-x:hidden}
     }
 
     .mp-chapter-title {
-      font-family: inherit;
+      font-family: inherit !important;
       font-size: 32px !important;
       font-weight: 700;
       line-height: 1.18;
       margin: 0 0 6px;
+      color: inherit !important;
     }
 
     .mp-chapter-tagline {
@@ -4888,16 +4889,16 @@ html:has(.si-root),html:has(.si-root) body{overflow-x:hidden}
     }
 
     .mp-panel-heading {
-      font-family: inherit;
+      font-family: inherit !important;
       font-size: 22px !important;
       font-weight: 700;
       line-height: 1.25;
-      color: var(--mp-blue);
+      color: var(--mp-blue) !important;
       margin: 0 0 14px;
     }
 
     .mp-panel--sleepwear .mp-panel-heading {
-      color: var(--mp-mustard);
+      color: var(--mp-mustard) !important;
     }
 
     .mp-panel p {
