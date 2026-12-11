@@ -1333,6 +1333,14 @@ footer.site .disclosure{margin:14px 0}
 .prose h3{font-size:var(--fs-h3);font-weight:700;letter-spacing:-.01em;margin:26px 0 8px;
           scroll-margin-top:84px}
 .prose p{margin:0 0 16px}
+/* [[grid:N]]...[[/grid]] (blog.py _grid_wrap): N products side by side instead of
+   stacked, each ### heading + its own paragraphs/cards in one cell. */
+.prose .prod-grid{display:grid;grid-template-columns:repeat(var(--cols),1fr);gap:18px 22px;margin:20px 0}
+.prose .prod-cell{min-width:0}
+.prose .prod-cell h3{margin-top:0}
+.prose .prod-cell .picks-page-grid-lasso,.prose .prod-cell .compare-card{margin:10px 0 0!important;max-width:none!important}
+@media(max-width:860px){.prose .prod-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.prose .prod-grid{grid-template-columns:1fr}}
 /* Boxed callouts (Key Takeaways, the [[toc]] jump-list). Was a left-accent
    stripe shared with .deal-gone's old language -- replaced 2026-09-05 with
    a uniform 1px border in the same two accent colors, so the two box types
