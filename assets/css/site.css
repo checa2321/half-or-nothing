@@ -4513,3 +4513,561 @@ html:has(.si-root),html:has(.si-root) body{overflow-x:hidden}
 .prose.lay-mag.lay.magazine-v2.lay-electronoir .snr .snr-toast.on{opacity:1;transform:none}
 @media (max-width:900px){.prose.lay-mag.lay.magazine-v2.lay-electronoir .snr .snr-brief{grid-template-columns:minmax(0,1fr)}.prose.lay-mag.lay.magazine-v2.lay-electronoir .snr .snr-card{grid-template-columns:minmax(0,1fr)}.prose.lay-mag.lay.magazine-v2.lay-electronoir .snr .snr-frame{position:static;border-right:0;border-bottom:1px solid var(--hl)}}
 @media (max-width:640px){.prose.lay-mag.lay.magazine-v2.lay-electronoir .snr .snr-top{padding:14px 18px}.prose.lay-mag.lay.magazine-v2.lay-electronoir .snr .snr-hero{padding:30px 18px 28px}.prose.lay-mag.lay.magazine-v2.lay-electronoir .snr .snr-brief,.prose.lay-mag.lay.magazine-v2.lay-electronoir .snr .snr-filter,.prose.lay-mag.lay.magazine-v2.lay-electronoir .snr .snr-cards,.prose.lay-mag.lay.magazine-v2.lay-electronoir .snr .snr-trials,.prose.lay-mag.lay.magazine-v2.lay-electronoir .snr .snr-method,.prose.lay-mag.lay.magazine-v2.lay-electronoir .snr .snr-faq{margin-left:14px;margin-right:14px}.prose.lay-mag.lay.magazine-v2.lay-electronoir .snr .snr-body,.prose.lay-mag.lay.magazine-v2.lay-electronoir .snr .snr-frame{padding:20px 16px}.prose.lay-mag.lay.magazine-v2.lay-electronoir .snr .snr-method{padding:20px 18px}.prose.lay-mag.lay.magazine-v2.lay-electronoir .snr .snr-stack{grid-template-columns:minmax(0,1fr)}}
+
+/* Matching Pajamas Edit layout (Che hand-off, Dec 11 2026) -- matching_pajamas_edit_editorial.py */
+    /* ==========================================================================
+       HALF OR NOTHING — .mp-* COLOR-BAND LAYOUT (18 PRODUCTS, SMALL PRODUCT NAMES)
+       Bands: Pine Green #1B4332, Cranberry Red #8B1E3F, Mustard #C48B28,
+       Deep Blue #1D3557, and Pine Green #1B4332 for Chapter 05.
+       No cream background, no black, no global resets.
+       ========================================================================== */
+
+    .mp-wrap {
+      --mp-pine: #1B4332;
+      --mp-cranberry: #8B1E3F;
+      --mp-mustard: #C48B28;
+      --mp-blue: #1D3557;
+      --mp-white: #FFFFFF;
+      --mp-frost: #F4F7FA;
+      --mp-ink: #1D3557;
+      --mp-ink-soft: #3B536E;
+      font-family: inherit;
+      color: var(--mp-ink);
+      margin: 24px 0 32px;
+    }
+
+    /* Sticky Chapter Index Bar */
+    .mp-sticky-nav {
+      position: sticky;
+      top: 0;
+      z-index: 60;
+      background-color: var(--mp-white);
+      border-top: 3px solid var(--mp-blue);
+      border-bottom: 3px solid var(--mp-blue);
+      border-radius: 6px;
+      padding: 10px 14px;
+      margin-bottom: 24px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .mp-sticky-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 12px;
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 600;
+      line-height: 1.25;
+      text-decoration: none;
+      border-radius: 4px;
+      color: var(--mp-blue);
+      background-color: var(--mp-frost);
+    }
+
+    .mp-sticky-btn:hover,
+    .mp-sticky-btn:focus-visible {
+      color: var(--mp-white);
+      background-color: var(--mp-blue);
+    }
+
+    /* Buffalo Plaid & Pajama Stripe Borders / Separators */
+    .mp-plaid-strip {
+      height: 12px;
+      width: 100%;
+      background-color: var(--mp-cranberry);
+      background-image:
+        repeating-linear-gradient(
+          90deg,
+          rgba(29, 53, 87, 0.52) 0 12px,
+          transparent 12px 24px
+        ),
+        repeating-linear-gradient(
+          0deg,
+          rgba(29, 53, 87, 0.52) 0 6px,
+          transparent 6px 12px
+        );
+    }
+
+    .mp-stripe-strip {
+      height: 10px;
+      width: 100%;
+      background-image: repeating-linear-gradient(
+        90deg,
+        var(--mp-pine) 0 14px,
+        var(--mp-white) 14px 17px,
+        var(--mp-cranberry) 17px 31px,
+        var(--mp-white) 31px 34px,
+        var(--mp-mustard) 34px 41px,
+        var(--mp-white) 41px 44px
+      );
+    }
+
+    .mp-band-divider {
+      margin: 26px 0;
+      border-radius: 4px;
+      overflow: hidden;
+    }
+
+    /* From Dann Personal Box */
+    .mp-from-dann {
+      background-color: var(--mp-cranberry);
+      color: var(--mp-white);
+      border: 3px solid var(--mp-mustard);
+      border-radius: 8px;
+      padding: 24px 26px;
+      margin-bottom: 22px;
+    }
+
+    .mp-from-dann-kicker {
+      font-family: inherit;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--mp-mustard);
+      margin: 0 0 10px;
+    }
+
+    .mp-from-dann p {
+      font-family: inherit;
+      font-size: 15.5px;
+      line-height: 1.66;
+      color: var(--mp-white);
+      margin: 0 0 12px;
+    }
+
+    .mp-from-dann p:last-child {
+      margin-bottom: 0;
+    }
+
+    /* Intro Block */
+    .mp-intro {
+      background-color: var(--mp-frost);
+      border-left: 6px solid var(--mp-mustard);
+      border-right: 6px solid var(--mp-blue);
+      border-radius: 6px;
+      padding: 22px 26px;
+      margin-bottom: 24px;
+    }
+
+    .mp-intro p {
+      font-family: inherit;
+      font-size: 15.5px;
+      line-height: 1.66;
+      color: var(--mp-ink);
+      margin: 0 0 12px;
+    }
+
+    .mp-intro p:last-child {
+      margin-bottom: 0;
+    }
+
+    /* Saturated Chapter Bands */
+    .mp-band {
+      position: relative;
+      border-radius: 10px;
+      overflow: hidden;
+      margin-bottom: 26px;
+      border: 2px solid var(--mp-blue);
+    }
+
+    .mp-band--pine {
+      background-color: var(--mp-pine);
+      color: var(--mp-white);
+    }
+
+    .mp-band--cranberry {
+      background-color: var(--mp-cranberry);
+      color: var(--mp-white);
+    }
+
+    .mp-band--mustard {
+      background-color: var(--mp-mustard);
+      color: var(--mp-blue);
+    }
+
+    .mp-band--blue {
+      background-color: var(--mp-blue);
+      color: var(--mp-white);
+    }
+
+    .mp-band-inner {
+      position: relative;
+      z-index: 2;
+      padding: 24px 26px 28px;
+    }
+
+    .mp-chapter-top {
+      position: relative;
+      padding-right: 92px;
+      margin-bottom: 22px;
+      padding-bottom: 16px;
+      border-bottom: 2px solid rgba(255, 255, 255, 0.25);
+    }
+
+    .mp-band--mustard .mp-chapter-top {
+      border-bottom-color: rgba(29, 53, 87, 0.25);
+    }
+
+    .mp-giant-number {
+      position: absolute;
+      top: -8px;
+      right: 0;
+      font-family: inherit;
+      font-size: 64px;
+      font-weight: 700;
+      line-height: 0.95;
+      opacity: 0.28;
+      pointer-events: none;
+      user-select: none;
+    }
+
+    .mp-chapter-title {
+      font-family: inherit;
+      font-size: 32px !important;
+      font-weight: 700;
+      line-height: 1.18;
+      margin: 0 0 6px;
+    }
+
+    .mp-chapter-tagline {
+      font-family: inherit;
+      font-style: italic;
+      font-size: 16px;
+      line-height: 1.45;
+      margin: 0 0 10px;
+    }
+
+    .mp-chapter-copy {
+      font-family: inherit;
+      font-size: 14.5px;
+      line-height: 1.62;
+      margin: 0;
+      max-width: 72ch;
+    }
+
+    /* 3-Column Product Grid (1 Column on Mobile) */
+    .mp-cards-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .mp-card {
+      background-color: var(--mp-white);
+      color: var(--mp-ink);
+      border-radius: 6px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      border: 2px solid var(--mp-white);
+    }
+
+    .mp-card::before {
+      content: "";
+      display: block;
+      height: 8px;
+      width: 100%;
+      background-color: var(--mp-cranberry);
+      background-image:
+        repeating-linear-gradient(
+          90deg,
+          rgba(29, 53, 87, 0.55) 0 10px,
+          transparent 10px 20px
+        ),
+        repeating-linear-gradient(
+          0deg,
+          rgba(29, 53, 87, 0.55) 0 4px,
+          transparent 4px 8px
+        );
+    }
+
+    .mp-card::after {
+      content: "";
+      display: block;
+      height: 6px;
+      width: 100%;
+      background-image: repeating-linear-gradient(
+        90deg,
+        var(--mp-pine) 0 12px,
+        var(--mp-white) 12px 15px,
+        var(--mp-mustard) 15px 22px,
+        var(--mp-white) 22px 25px,
+        var(--mp-blue) 25px 37px,
+        var(--mp-white) 37px 40px
+      );
+    }
+
+    .mp-card-content {
+      padding: 13px 15px 15px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+
+    .mp-card-brand {
+      font-family: inherit;
+      font-size: 11px !important;
+      font-weight: 700;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      line-height: 1.3;
+      color: var(--mp-cranberry);
+      margin: 0 0 5px;
+    }
+
+    .mp-card-brand a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .mp-card-name {
+      font-family: inherit;
+      font-size: 13.5px !important;
+      font-weight: 700;
+      line-height: 1.35;
+      color: var(--mp-blue);
+      margin: 0 0 7px;
+    }
+
+    .mp-card-name a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .mp-card-name a:hover,
+    .mp-card-name a:focus-visible {
+      color: var(--mp-cranberry);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+
+    .mp-card-desc {
+      font-family: inherit;
+      font-size: 13px !important;
+      line-height: 1.5;
+      color: var(--mp-ink-soft);
+      margin: 0 0 12px;
+    }
+
+    .mp-card-desc a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    /* Live HON Card Slot (No Fixed Height, Fits 120px Square Image + Button) */
+    .mp-live-slot {
+      margin-top: auto;
+      width: 100%;
+    }
+
+    /* Calmer Editorial Sections Below Chapters */
+    .mp-panel {
+      background-color: var(--mp-white);
+      border: 2px solid var(--mp-blue);
+      border-radius: 8px;
+      padding: 24px 26px;
+      margin-bottom: 22px;
+    }
+
+    .mp-panel--guide {
+      border-left: 8px solid var(--mp-pine);
+    }
+
+    .mp-panel--sleepwear {
+      background-color: var(--mp-blue);
+      color: var(--mp-white);
+      border-color: var(--mp-mustard);
+    }
+
+    .mp-panel--faq {
+      border-left: 8px solid var(--mp-cranberry);
+    }
+
+    .mp-panel-heading {
+      font-family: inherit;
+      font-size: 22px !important;
+      font-weight: 700;
+      line-height: 1.25;
+      color: var(--mp-blue);
+      margin: 0 0 14px;
+    }
+
+    .mp-panel--sleepwear .mp-panel-heading {
+      color: var(--mp-mustard);
+    }
+
+    .mp-panel p {
+      font-family: inherit;
+      font-size: 15.5px;
+      line-height: 1.65;
+      margin: 0 0 12px;
+    }
+
+    .mp-panel p:last-child {
+      margin-bottom: 0;
+    }
+
+    .mp-panel a {
+      color: var(--mp-cranberry);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+
+    .mp-panel--sleepwear a {
+      color: var(--mp-white);
+    }
+
+    /* Before You Buy (4 Points) */
+    .mp-before-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+      margin-top: 10px;
+    }
+
+    .mp-before-box {
+      background-color: var(--mp-frost);
+      border-top: 5px solid var(--mp-mustard);
+      border-radius: 5px;
+      padding: 15px 17px;
+    }
+
+    .mp-before-box h3 {
+      font-family: inherit;
+      font-size: 16px !important;
+      font-weight: 700;
+      line-height: 1.35;
+      color: var(--mp-blue);
+      margin: 0 0 6px;
+    }
+
+    .mp-before-box p {
+      font-family: inherit;
+      font-size: 15px;
+      line-height: 1.6;
+      color: var(--mp-ink);
+      margin: 0;
+    }
+
+    /* FAQ (Questions in H3) */
+    .mp-faq-list {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px 24px;
+      margin-top: 12px;
+    }
+
+    .mp-faq-entry {
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--mp-frost);
+    }
+
+    .mp-faq-entry h3 {
+      font-family: inherit;
+      font-size: 16px !important;
+      font-weight: 700;
+      line-height: 1.38;
+      color: var(--mp-pine);
+      margin: 0 0 6px;
+    }
+
+    .mp-faq-entry p {
+      font-family: inherit;
+      font-size: 15px;
+      line-height: 1.6;
+      color: var(--mp-ink);
+      margin: 0;
+    }
+
+    @media (max-width: 768px) {
+      .mp-cards-grid,
+      .mp-before-grid,
+      .mp-faq-list {
+        grid-template-columns: 1fr;
+      }
+
+      .mp-band-inner,
+      .mp-panel,
+      .mp-from-dann,
+      .mp-intro {
+        padding: 18px 16px;
+      }
+
+      .mp-chapter-title {
+        font-size: 24px;
+      }
+
+      .mp-giant-number {
+        font-size: 46px;
+      }
+    }
+  
+    .mp-top-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 32px;
+      align-items: start;
+      margin: 28px 0 30px;
+    }
+
+    .mp-kt-card {
+      background-color: #FFFFFF;
+      border: 2px solid #1B4332;
+      border-top: 14px solid #1B4332;
+      border-radius: 6px;
+      padding: 30px 32px 26px;
+    }
+
+    .mp-kt-card .kt-label {
+      font-size: 13px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: #1B4332;
+      margin: 0 0 18px;
+    }
+
+    .mp-kt-card ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .mp-kt-card li {
+      position: relative;
+      padding-left: 22px;
+      margin: 0 0 14px;
+      font-size: 17px;
+      line-height: 1.55;
+      color: #1D3557;
+    }
+
+    .mp-kt-card li:last-child {
+      margin-bottom: 0;
+    }
+
+    .mp-kt-card li::before {
+      content: "";
+      position: absolute;
+      left: 2px;
+      top: 0.7em;
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background-color: #8B1E3F;
+    }
+
+    .mp-top-grid .mp-from-dann {
+      margin-bottom: 0;
+      box-shadow: 10px 10px 0 #1D3557;
+    }
+
+    @media (max-width: 860px) {
+      .mp-top-grid {
+        grid-template-columns: 1fr;
+      }
+    }
