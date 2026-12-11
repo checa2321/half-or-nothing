@@ -1336,8 +1336,9 @@ footer.site .disclosure{margin:14px 0}
 /* [[grid:N]]...[[/grid]] (blog.py _grid_wrap): N products side by side instead of
    stacked, each ### heading + its own paragraphs/cards in one cell. */
 .prose .prod-grid{display:grid;grid-template-columns:repeat(var(--cols),1fr);gap:18px 22px;margin:20px 0}
-.prose .prod-cell{min-width:0}
+.prose .prod-cell{min-width:0;display:flex;flex-direction:column}
 .prose .prod-cell h3{margin-top:0}
+.prose .prod-cell>.live-card{order:-1;margin-bottom:14px}
 @media(max-width:860px){.prose .prod-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:560px){.prose .prod-grid{grid-template-columns:1fr}}
 /* .live-card: one consistent card for every [[grid:N]] cell -- eBay or Amazon,
