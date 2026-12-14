@@ -627,17 +627,63 @@ h2 {
 .editorial article:nth-child(2) h3 {
   max-width: 49%;
 }
-footer {
-  padding: 24px 0 44px;
-  border-top: 1px solid var(--line);
-  line-height: 2;
-  color: var(--muted);
-  font-size: 13px;
-}
-footer a {
-  text-decoration: underline;
-  margin-right: 20px;
-}
+@font-face{font-family:"Playfair Display";src:url(/assets/fonts/playfair-display-var-latin.woff2)}
+body>footer{--ink:#1a1a1a;--hon:var(--red);--sans:DM,Arial,sans-serif;--serif:Georgia,serif;--line-grad:linear-gradient(90deg,#D93A12,#E8890C 42%,#F0A500 62%,#00A863);margin-top:56px;font-size:12.5px}
+footer a{text-decoration:none}
+footer summary::-webkit-details-marker{display:none}
+footer summary{gap:16px;align-items:center}
+body>footer .cl{height:3px;background:var(--line-grad)}
+.social{display:flex;gap:10px;flex-wrap:wrap;align-self:flex-start}
+.social a{width:44px;height:44px;border:1px solid #bdb6a4;color:var(--ink);border-radius:50%;display:grid;place-items:center;transition:.15s}
+body>footer summary{cursor:pointer;color:var(--ink);font:700 13px var(--sans);list-style:none;display:flex;justify-content:space-between}
+body>footer details p{margin-top:10px;max-width:880px;line-height:1.6}
+body>footer details a{color:var(--hon);text-decoration:underline;text-underline-offset:2px}
+.f-cats{margin-top:12px;display:flex;flex-wrap:wrap;gap:6px 18px}
+.f-cats a{color:#4a483f;text-decoration:none}
+.f-cats a:hover{color:var(--hon)}
+/* body>footer: editorial, serif accordions */
+body>footer{background:#efece4;color:#55534a}
+body>footer .wrap{padding-top:56px;padding-bottom:36px}
+.f-top{display:flex;justify-content:space-between;align-items:flex-start;gap:40px;margin-bottom:40px;flex-wrap:wrap}
+.f-logo{display:flex;align-items:center;gap:12px;color:var(--ink)}
+.f-logo svg{width:34px;height:34px;flex:none}
+.f-word{display:flex;flex-wrap:wrap;align-items:baseline;gap:5px;font:800 17px/1 var(--sans);letter-spacing:.01em}
+.f-word i{font:italic 500 13px var(--serif);color:#777}
+.f-word .o{color:transparent;-webkit-text-stroke:1.2px var(--ink)}
+.f-word small{flex-basis:100%;margin-top:5px;font:500 8.5px var(--sans);letter-spacing:.02em;color:#777}
+.f-brand p{margin-top:22px;max-width:340px;font-size:15px;line-height:1.55;color:#55534a}
+.social a{background:#fff;border:1px solid #e1ddd2;box-shadow:0 1px 2px rgba(0,0,0,.04);width:52px;height:52px}
+.social a:hover{background:var(--hon);border-color:var(--hon);color:#fff}
+.social{gap:14px}
+.f-acc{display:grid;grid-template-columns:1fr 1fr;column-gap:78px;border-top:1px solid #d6d1c3;align-items:start}
+.f-acc details{border-top:0;border-bottom:1px solid #d6d1c3;padding:0}
+.f-acc summary{padding:30px 0;font:500 clamp(24px,2.6vw,34px)/1.1 "Playfair Display",Georgia,serif;letter-spacing:-.01em;color:var(--ink)}
+.f-acc summary::after{content:"+";font:400 26px var(--sans);color:var(--hon)}
+.f-acc details[open] summary::after{content:"\2212"}
+.f-acc details>p,.f-acc .f-cats{padding-bottom:26px;margin-top:0;font-size:13.5px;line-height:1.65}
+.f-acc .f-cats{margin-top:0}
+.f-base{border-top:0;margin-top:30px;padding-top:0;display:flex;gap:12px;align-items:center;flex-wrap:wrap;font:500 13px ui-monospace,"SF Mono",Menlo,monospace;letter-spacing:.04em;color:#6b6960}
+.f-base a{color:var(--ink);font-weight:700;text-decoration:none}
+.f-base a:hover{color:var(--hon)}
+.f-base i{font-style:normal}
+@media(max-width:800px){.f-acc{grid-template-columns:1fr}}
+:root[data-theme=dark] body>footer{background:#1a1917;color:#b9b6ac}
+:root[data-theme=dark] .f-acc,:root[data-theme=dark] .f-acc details{border-color:#38352f}
+footer .social a{width:clamp(40px,13vw,52px);height:clamp(40px,13vw,52px)}
+footer .social{gap:clamp(8px,3vw,14px)}
+footer .f-logo svg{stroke:none}
+footer .f-brand p{margin-bottom:0}
+html[data-theme=dark] footer{--ink:#faf8f1}
+html[data-theme=dark] footer :is(.f-brand p,.f-base,.f-cats a,.f-word small){color:#ccc8be}
+html[data-theme=dark] footer .social a{background:#282722;border-color:#454440}
+#brandSearch{width:100%;border:1px solid var(--line);background:transparent;color:inherit;border-radius:24px;padding:12px 16px;font:16px DM}
+#brandGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+#brandGrid button{padding:10px 12px;border:1px solid var(--line);border-radius:12px;text-align:left;overflow-wrap:anywhere;font-weight:700}
+#brandGrid button:hover,#brandGrid button:focus-visible{border-color:var(--red)}
+#brandGrid small{display:block;color:var(--muted);font-weight:400}
+#brandPages{margin:14px 0}
+#brandPages button{padding:10px 0;color:var(--red)}
+#brandPages button:disabled{color:var(--muted);opacity:.6}
 dialog {
   border: 0;
   border-radius: 18px;
@@ -1153,10 +1199,7 @@ dialog img {
 }
 .destinations,
 .section-title,
-.e-cats,
-.f-base,
-.social,
-.f-cats {
+.e-cats {
   display: flex;
   align-items: center;
   gap: 18px;
@@ -1205,8 +1248,7 @@ dialog img {
   color: white;
 }
 .story-band,
-.picks-trials-row,
-.f-top {
+.picks-trials-row {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 26px;
@@ -1285,26 +1327,6 @@ summary {
   margin-top: auto;
   font-style: normal;
   text-decoration: underline;
-}
-footer .f-logo svg {
-  width: 40px;
-  height: 40px;
-  stroke: none;
-}
-.f-word {
-  font-size: 22px;
-}
-.f-word small {
-  font-size: 13px;
-  display: block;
-}
-.f-logo {
-  display: flex;
-  gap: 12px;
-  align-items: center;
-}
-.f-base {
-  margin-top: 20px;
 }
 .list a {
   display: block;
@@ -1411,8 +1433,7 @@ html[data-theme="dark"] .f-logo svg path:last-child {
     height: 36px;
     max-width: 93px;
   }
-  .story-band,
-  .f-top {
+  .story-band {
     grid-template-columns: 1fr;
   }
   .note > span:last-child {
@@ -2060,19 +2081,39 @@ html[data-theme="dark"] .f-logo svg path:last-child {
     if ("brands" in d) {
       dialog.close();
       await load();
-      const brands = [
-        ...new Set([...available.values()].filter(fresh).map((x) => x.brand)),
-      ].sort();
+      const counts = new Map();
+      const labels = new Set([...Object.values(categories), "eBay", "Amazon", "Unbranded"]);
+      for (const x of available.values()) {
+        if (fresh(x) && x.brand && !labels.has(x.brand)) counts.set(x.brand, (counts.get(x.brand) || 0) + 1);
+      }
+      const brands = [...counts.keys()].sort((a, b) =>
+        counts.get(b) - counts.get(a) || a.localeCompare(b));
       show(
-        '<div class="cap">Browse</div><h3>Shop by brand</h3><a href="/brands.html">Open the full brand directory ↗</a><div class="list">' +
-          brands
-            .map(
-              (b) =>
-                '<button data-brand="' + esc(b) + '">' + esc(b) + "</button>",
-            )
-            .join("") +
-          "</div>",
+        '<div class="cap">Browse</div><h3>Shop by brand</h3>' +
+        '<input id="brandSearch" type="search" aria-label="Search brands" placeholder="Search brands">' +
+        '<p id="brandCount" role="status"></p><div id="brandGrid"></div>' +
+        '<div class="row between" id="brandPages"><button id="prevBrand">← Previous</button><button id="nextBrand">Next →</button></div>' +
+        '<a href="/brands.html">Full brand directory ↗</a>',
       );
+      const input = $("#brandSearch");
+      const size = 8;
+      function renderBrands(start) {
+        const query = input.value.trim().toLowerCase();
+        const matches = brands.filter(b => b.toLowerCase().includes(query));
+        const end = Math.min(start + size, matches.length);
+        $("#brandCount").textContent = matches.length
+          ? (query ? "Matches" : "Most deals") + " · " + (start + 1) + "–" + end + " of " + matches.length
+          : "No matching brands. Try another name.";
+        $("#brandGrid").innerHTML = matches.slice(start, end).map(b =>
+          '<button data-brand="' + esc(b) + '">' + esc(b) + '<small>' + counts.get(b) +
+          (counts.get(b) === 1 ? " deal" : " deals") + "</small></button>").join("");
+        $("#prevBrand").disabled = !start;
+        $("#nextBrand").disabled = end === matches.length;
+        $("#prevBrand").onclick = () => renderBrands(start - size);
+        $("#nextBrand").onclick = () => renderBrands(end);
+      }
+      input.oninput = () => renderBrands(0);
+      renderBrands(0);
     }
     if ("method" in d)
       show(
