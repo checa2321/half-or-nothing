@@ -40,7 +40,7 @@
 <meta name="twitter:image" content="https://halfornothing.com/logo-og.png">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://halfornothing.com/#website","url":"https://halfornothing.com/","name":"Half or Nothing","description":"50% off or it doesn't make the page."},{"@type":"Organization","@id":"https://halfornothing.com/#org","url":"https://halfornothing.com/","name":"Half or Nothing","description":"50% off or it doesn't make the page.","logo":"https://halfornothing.com/logo-512.png","founder":[{"@type":"Person","@id":"https://halfornothing.com/blog/author/checarlos-cruz.html#person","name":"Checarlos Cruz","url":"https://halfornothing.com/blog/author/checarlos-cruz.html"},{"@type":"Person","@id":"https://halfornothing.com/blog/author/dann-nazario.html#person","name":"Dann Nazario","url":"https://halfornothing.com/blog/author/dann-nazario.html"}],"sameAs":["https://www.instagram.com/halfornothing_","https://www.facebook.com/profile.php?id=61593284395516","https://www.tiktok.com/@halfornothing_","https://www.pinterest.com/halfornothing_/","https://x.com/halfornothing_"],"contactPoint":{"@type":"ContactPoint","contactType":"customer service","email":"halfornothing@halfornothing.com"},"address":{"@type":"PostalAddress","addressLocality":"Corpus Christi","addressRegion":"TX","addressCountry":"US"}}]}</script>
 <script>(function(){try{var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
-<link rel="stylesheet" href="/assets/css/site.css?v=2097d924af"><link rel="stylesheet" href="/assets/css/home_editorial2.css?v=6f3762451d"></head><body id="top" class="inner-page ">
+<link rel="stylesheet" href="/assets/css/site.css?v=cae6248072"><link rel="stylesheet" href="/assets/css/home_editorial2.css?v=59a7cb3666"></head><body id="top" class="inner-page ">
 <a class="skip" href="#main">Skip to deals</a>
 <div class="bar">50% off or it doesn't make the page. <a href="/how-we-verify-deals.html"><u>See how we choose &#8599;</u></a></div>
 <header><div class="wrap">
@@ -67,8 +67,8 @@ finding it, and I don't have to depend on anybody else's app to actually deliver
 probably isn't the last chapter of this story.</p>
 
 <h2>What counts as a deal here</h2>
-<p>Everything on this page is at least <strong>50% off</strong> its listed price. That's not a
-guideline, it's a filter. Anything under 50% never makes it onto the page at all.</p>
+<p>I use the retailer's reference price and round the savings to the nearest whole percent.
+A discount of 49.5% rounds to <strong>50% off</strong> and makes the cut.</p>
 <p>You're asking why 50%? Because if I'm already spending the time to look for a product, I'd
 rather it be something where I buy it and go "wow, that actually came out cheap," instead of
 something where I saved two or three dollars. I want the amount to be big enough that the
@@ -80,33 +80,22 @@ a lot, and finding the best deal is the whole priority of this service.</p>
 <ul>
 <li><strong>eBay</strong>, through eBay's official Browse API. Honestly, a lot of things here
 are cheaper than they are on Amazon.</li>
-<li><strong>Walmart</strong>, through Walmart's official Affiliate API. The product data
-works now, still waiting on the actual affiliate approval before it shows up on the page.</li>
-<li><strong>Macy's</strong>, through Sovrn's affiliate network: <a href="https://sovrn.co/97b3a3r" target="_blank" rel="noopener sponsored">just getting this one connected</a>.</li>
+<li><strong>Amazon</strong>, through Amazon Picks and product data from Amazon's Creators API.</li>
 </ul>
 
 <h2>The Amazon picks work differently</h2>
-<p>There's a small section on the front page called Amazon picks, and I want to be upfront
-about it, because it doesn't work like the rest of this site.</p>
-<p>Those aren't found by the scanner. They're things I picked myself, one at a time, and the
-note under each one is me telling you why I think it's worth your money. They still have to
-clear the same 50% bar to get there. The difference is that I check that one by hand instead
-of letting the code do it.</p>
-<p>You'll notice they don't show a price or a discount percentage the way everything else on
-this page does. That's not me hiding the number. Amazon only lets you display their prices if
-you pull them live from their API, and getting access to that API takes a sales history I
-don't have yet. I'd rather send you to the product page, where the price is always the real
-one, than put a number on my page that I can't keep honest. The day I qualify for that API,
-those picks will look like every other card here.</p>
+<p>We combine editorial selections with products found using Amazon's data.
+When a recent price is available, you can see when we checked it.
+Some picks link straight to Amazon for the current price. Check the variant, seller and any coupon before buying.</p>
 <p>They're affiliate links like the rest. I put something in that section because I'd tell a
 friend to buy it, not because of what it pays.</p>
 
 <h2>How often it updates, and what "seen" means</h2>
 <p>The page rebuilds every hour. Each listing shows how long ago it was last confirmed in a
 feed.</p>
-<p>A deal stays on the page while it has been re-confirmed at its retailer within the last
-6 hours. Past that we can no longer vouch that it is still there,
-so it comes off. Not because I know it's dead, but because I can't vouch for it anymore.</p>
+<p>On the homepage we show eBay deals checked within the last six hours.
+Elsewhere, selected sellers, fashion and beauty listings can remain visible for up to 48 hours.
+The time on a listing tells you when we last saw it, even if the site has refreshed since then.</p>
 <p>My best advice: once you find a deal, if you're not buying it right away, at least put it on
 a list of your own or save it as a bookmark. That way you still have it even if it disappears
 from my page. And keep in mind that the whole point of this page is to find you the best deal,
@@ -120,9 +109,7 @@ a guarantee.</li>
 <li>No stock guarantee. An item can be listed here and be sold out by the time you click.
 Another thing: if we're talking about clothing, it might not be there in your size. That's
 happened to me personally.</li>
-<li>No price history and no analysis of whether something is actually a good price
-historically. This is a discount filter, not a research tool. For that there are other tools
-worth recommending, like Keepa.</li>
+<li>Our price history begins when we find a listing. It cannot tell you what buyers paid before then.</li>
 <li>Nothing here is hand-tested. I haven't used these products and I'm not reviewing them.</li>
 <li>If you're outside the US, some items may not ship to you, especially on eBay. That's
 happened to me with orders going to Puerto Rico, and then the deal is useless to you. :(</li>
@@ -131,10 +118,7 @@ happened to me with orders going to Puerto Rico, and then the deal is useless to
 <h2>How it's paid for</h2>
 <p>Some links on this site are affiliate links. If you buy through one, I may earn a commission
 at no extra cost to you.</p>
-<p>Commission does not affect what shows up in the deals feed or in what order. Listings there
-default to newest first, and you can re-sort by discount, price, or name -- commission is never
-a factor in either. The Amazon picks are the one hand-chosen part of this site, and I said above
-how I choose them.</p>
+<p>Commission does not affect what shows up in the deals feed or in what order. The homepage starts with Featured deals. You can sort by biggest discount or lowest price.</p>
 <p>My purpose here is to help you find the best offer. And if you can help me back by using my
 link, that covers what I need to keep the page running and to keep improving it.</p>
 
