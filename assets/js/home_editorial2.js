@@ -207,6 +207,90 @@ if(grid){
 /* Shop the Look: pointing at a piece on the board lights its row in "In this look", and the other way round */
 $$('.look').forEach(function(l){function hl(n,on){$$('[data-n="'+n+'"]',l).forEach(function(x){x.classList.toggle('hl',on)})}
  $$('[data-n]',l).forEach(function(x){var n=x.getAttribute('data-n');['mouseenter','focusin'].forEach(function(e){x.addEventListener(e,function(){hl(n,true)})});['mouseleave','focusout'].forEach(function(e){x.addEventListener(e,function(){hl(n,false)})})})});
+/* One pair per look. Compare the same cents as the item list, never a list price. */
+(function(){
+ var game=$('#price-game'), start=$('.pg-start');
+ if(!game||!game.showModal)return;
+ var pool=[];
+ $$('.looks .look,.tl-look').forEach(function(look){
+  var rows=$$('li[data-cents]',look), pairs=[];
+  rows.forEach(function(a,i){
+   rows.slice(i+1).forEach(function(b){
+    if(a.dataset.cents!==b.dataset.cents&&$('img',a).src!==$('img',b).src)pairs.push([a,b]);
+   });
+  });
+  if(pairs.length)pool.push({look:look,pairs:pairs});
+ });
+ if(!pool.length)return;
+ var cards=$$('.pg-pair button',game), actions=$('.pg-actions',game), next=$('button',actions);
+ var result=$('.pg-result',game), rounds,index,score,pair;
+ function pick(arr){return Math.floor(Math.random()*arr.length)}
+ function play(){
+  var bag=pool.slice();
+  rounds=[];score=0;index=0;
+  while(bag.length&&rounds.length<5)rounds.push(bag.splice(pick(bag),1)[0]);
+  if(!game.open)game.showModal();
+  showRound();
+ }
+ function showRound(){
+  var r=rounds[index], look=r.look;
+  pair=r.pairs[pick(r.pairs)].slice();
+  if(pick(pair))pair.reverse();
+  $('.pg-round',game).textContent='Round '+(index+1)+' / '+rounds.length+'   ·   Score '+score;
+  $('.pg-name',game).textContent=$('h2',look).textContent;
+  $('a',actions).href='#'+(look.dataset.look||look.id);
+  actions.hidden=true;
+  $('.pg-date',game).textContent='';
+  result.textContent='Tap the piece with the lower price.';
+  cards.forEach(function(btn,i){
+   var row=pair[i], img=$('img',row);
+   btn.disabled=false;
+   btn.classList.remove('pg-win');
+   btn.innerHTML='<img alt=""><span></span><b>?</b>';
+   var photo=$('img',btn), title=$('.lk-tx a,.tl-tx a',row).textContent;
+   photo.onerror=function(){photo.hidden=true;$('span',btn).textContent=title};
+   photo.src=img.src;
+   $('span',btn).textContent=row.dataset.role||title;
+   btn.setAttribute('aria-label',title);
+  });
+  cards[0].focus({preventScroll:true});
+  game.scrollTop=0;
+ }
+ cards.forEach(function(btn,i){
+  btn.onclick=function(){
+   var win=+pair[0].dataset.cents<+pair[1].dataset.cents?0:1;
+   if(i===win)score++;
+   cards.forEach(function(card,k){
+    card.disabled=true;
+    card.classList.toggle('pg-win',k===win);
+    $('b',card).textContent=(k===win?'✓ ':'')+fmt(+pair[k].dataset.cents/100);
+    card.removeAttribute('aria-label');
+   });
+   var last=index+1===rounds.length;
+   var gap=fmt(Math.abs(pair[0].dataset.cents-pair[1].dataset.cents)/100);
+   result.textContent=(i===win?'You got it! ':'Not quite. ')+(win===0?'Left':'Right')+' costs '+gap+' less. '+(last?'Final score ':'Score ')+score+'/'+(index+1);
+   $('.pg-round',game).textContent='Round '+(index+1)+' / '+rounds.length+'   ·   Score '+score;
+   $('.pg-date',game).textContent=$('.lk-date,.tl-panel .tl-date',rounds[index].look).textContent;
+   actions.hidden=false;
+   next.textContent=last?'Play again':'Next round →';
+   next.focus();
+  };
+ });
+ next.onclick=function(){if(++index===rounds.length)play();else showRound()};
+ start.hidden=false;
+ start.onclick=play;
+ $('.pg-close',game).onclick=function(){game.close()};
+ game.onclick=function(e){
+  var box=game.getBoundingClientRect();
+  if(e.target===game&&(e.clientX<box.left||e.clientX>box.right||e.clientY<box.top||e.clientY>box.bottom))game.close();
+ };
+ $('a',actions).onclick=function(){
+  game.close();
+  var target=$('#tl-app')||rounds[index].look;
+  requestAnimationFrame(function(){target.scrollIntoView({block:'start'})});
+ };
+})();
+
 /* Try the Look: gallery > look > piece, driven by the URL hash (#slug, #slug/n) so Back and shared links work */
 (function(){var app=$('#tl-app');if(!app)return;var gal=$('#tl-gallery'),lookEls=$$('.tl-look',app);
  function show(){var p=decodeURIComponent(location.hash.slice(1)).split('/'),slug=p[0],n=p[1],look=slug&&$('#tl-'+slug);
@@ -217,7 +301,7 @@ $$('.look').forEach(function(l){function hl(n,on){$$('[data-n="'+n+'"]',l).forEa
  addEventListener('hashchange',show);show();
  lookEls.forEach(function(l){function hl(n,on){$$('.tl-dot[data-n="'+n+'"],.tl-list li[data-n="'+n+'"]',l).forEach(function(x){x.classList.toggle('hl',on)})}
   $$('.tl-dot,.tl-list li',l).forEach(function(x){var n=x.getAttribute('data-n');['mouseenter','focusin'].forEach(function(e){x.addEventListener(e,function(){hl(n,true)})});['mouseleave','focusout'].forEach(function(e){x.addEventListener(e,function(){hl(n,false)})})})});
- addEventListener('keydown',function(e){if(e.key==='Escape'&&location.hash){var p=location.hash.slice(1).split('/');location.hash=p.length>1?p[0]:''}})})();
+ addEventListener('keydown',function(e){if(e.key==='Escape'&&location.hash&&!$('#price-game[open]')){var p=location.hash.slice(1).split('/');location.hash=p.length>1?p[0]:''}})})();
 /* Try the Look extras: "Spin a look" lights the models one by one, slowing down, then opens the winner;
    "Print the receipt" prints the look as a till slip (re-cloned on each open so the print animation replays) */
 (function(){var b=$('#tl-spin'),row=$('.tl-row');if(!b||!row)return;var figs=$$('.tl-fig',row);
