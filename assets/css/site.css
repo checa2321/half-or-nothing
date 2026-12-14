@@ -5118,7 +5118,8 @@ html:has(.si-root),html:has(.si-root) body{overflow-x:hidden}
 .fg-who i { display: block; color: #8e651d; font-style: italic; margin-bottom: 6px; }
 .fg-who h3 { margin: 0 !important; font-size: 1.15rem !important; }
 .fg-products { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px 16px; margin: 18px 0; }
-.fg-product { padding-top: 12px; border-top: 1px solid var(--fg-line); }
+.fg-product { display: flex; flex-direction: column; padding-top: 12px; border-top: 1px solid var(--fg-line); }
+.fg-product > .live-card { height: auto; flex: 1 1 auto; }
 .fg-product h3 { margin: 14px 0 6px !important; font-size: clamp(15px, 1.6vw, 19px) !important; line-height: 1.2 !important; }
 .fg-product p { font-size: clamp(13px, 1.35vw, 15px); line-height: 1.45; margin: 4px 0; }
 .fg-best { color: #806121; font-style: italic; }
