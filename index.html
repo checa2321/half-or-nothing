@@ -251,7 +251,14 @@ input {
   align-items: center;
   padding: clamp(26px, 3.3vw, 58px);
   min-height: 390px;
-  background: var(--card);
+  background: linear-gradient(117deg, #f4efe6 20%, #e7decf 60%, #d0c2ab);
+}
+.lead::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(125deg, transparent 49%, #99887130 58%, #fff8e52e 71%, transparent 86%);
+  z-index: -2;
 }
 .lead img,
 .side img,
@@ -266,10 +273,10 @@ dialog img {
   z-index: -1;
 }
 .lead img {
-  height: 92%;
-  width: 42%;
-  top: 4%;
-  right: 2%;
+  height: 96%;
+  width: 46%;
+  top: 2%;
+  right: 1%;
 }
 .cap {
   font-size: 11px;
@@ -379,10 +386,13 @@ dialog .action:hover {
   flex-direction: column;
   justify-content: center;
   align-items: flex-start;
-  background: var(--card);
+  background: linear-gradient(115deg, #edf2f5, #d4e2eb);
+}
+.side:last-child {
+  background: linear-gradient(110deg, #fcf0ea, #f0dbcf);
 }
 .side img {
-  width: 42%;
+  width: 44%;
   height: 90%;
   right: 2%;
   top: 5%;
@@ -403,6 +413,7 @@ dialog .action:hover {
   display: none;
 }
 .side .cost {
+  max-width: 54%;
   margin: 10px 0 0;
   gap: 10px;
 }
@@ -493,7 +504,7 @@ h2 {
   grid-template-columns: repeat(5, minmax(0, 1fr));
   gap: 29px 18px;
 }
-.tile, .picks-trial, .story-card {
+.picks-trial, .story-card {
   background: var(--card);
   border: 1px solid var(--line);
   border-radius: 14px;
@@ -534,8 +545,6 @@ h2 {
   position: absolute;
   top: 7px;
   right: 7px;
-  border: 1px solid var(--line);
-  background: var(--card);
   width: 44px;
   height: 44px;
   justify-content: center;
@@ -965,6 +974,7 @@ dialog img {
     min-height: 32px;
   }
   .side .cost {
+    max-width: 100%;
     gap: 6px;
     margin-top: 4px;
   }
@@ -1324,6 +1334,7 @@ html[data-theme="dark"] body {
 }
 html[data-theme="dark"]
   :is(
+    .heart:not([aria-pressed="true"]),
     .follow:not(.active),
     .photo
   ) {
@@ -1341,6 +1352,15 @@ html[data-theme="dark"] .logo.light {
 }
 html[data-theme="dark"] .logo.dark {
   display: block;
+}
+html[data-theme="dark"] .lead {
+  background: linear-gradient(117deg, #28231e, #46392b);
+}
+html[data-theme="dark"] .side {
+  background: linear-gradient(115deg, #1d2b35, #2b414e);
+}
+html[data-theme="dark"] .side:last-child {
+  background: linear-gradient(110deg, #30211e, #50342e);
 }
 html[data-theme="dark"] .hero img {
   background: var(--photo);
@@ -1464,14 +1484,14 @@ html[data-theme="dark"] .f-logo svg path:last-child {
   font-size: clamp(43px, 5.1vw, 79px);
 }
 .lead > div {
-  max-width: 65%;
+  max-width: 53%;
 }
 @media (max-width: 680px) {
   .hero .lead h2 {
     font-size: clamp(37px, 10.6vw, 58px);
   }
-  .lead > div {
-    max-width: 61%;
+  .lead img {
+    width: 42%;
   }
   .note > span:last-child {
     display: block;
@@ -1697,6 +1717,22 @@ html[data-theme=dark] .info-lede{color:#c9c6bd}
       tell("Saved for this session only");
     }
   }
+  // Native dialogs also target the dialog itself when its padding is clicked.
+  function onBackdrop(event) {
+    if (event.target !== dialog) return false;
+    const { left, right, top, bottom } = dialog.getBoundingClientRect();
+    return event.clientX < left || event.clientX >= right ||
+      event.clientY < top || event.clientY >= bottom;
+  }
+  let startedOutside = false;
+  dialog.addEventListener("pointerdown", (event) => {
+    startedOutside = onBackdrop(event);
+  });
+  dialog.addEventListener("click", (event) => {
+    if (startedOutside && onBackdrop(event)) dialog.close();
+    startedOutside = false;
+  });
+
   function show(html) {
     delete $("#details").dataset.expires;
     $("#details").innerHTML = html;
