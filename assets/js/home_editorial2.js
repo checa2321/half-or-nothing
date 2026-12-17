@@ -42,7 +42,7 @@ if(grid){
    count.textContent='Showing '+Math.min(st.n,pk.length)+' of '+pk.length+' Amazon picks';empty.hidden=pk.length>0;more.hidden=st.n>=pk.length;return}
   withFeed(function(f){var l=sorted(f.filter(function(d){return matchCat(d)&&matchQ(d.title)}));
    grid.innerHTML=l.slice(0,st.n).map(card).join('');
-   count.textContent=recommendations?'0 matches': 'Showing '+Math.min(st.n,l.length).toLocaleString('en-US')+' of '+l.length.toLocaleString('en-US')+' deals'+(st.cat==='budget'?' · Under $20':'');
+   count.textContent=!l.length?'0 matches': 'Showing '+Math.min(st.n,l.length).toLocaleString('en-US')+' of '+l.length.toLocaleString('en-US')+' deals'+(st.cat==='budget'?' · Under $20':'');
    empty.hidden=l.length>0;more.hidden=st.n>=l.length})}
  function go(cat,scroll){st.cat=cat;st.n=10;draw();var btns=$$('.rail [data-category]');setOn(btns,btns.filter(function(b){return b.getAttribute('data-category')===cat})[0]||null);if(scroll)$('#deals').scrollIntoView({block:'start'})}
  $$('.rail [data-category]').forEach(function(b){b.addEventListener('click',function(){go(b.getAttribute('data-category'),true)})});
@@ -112,7 +112,7 @@ if(grid){
  function draw(){drawPicks();load(function(){var q=nrm(st.q).split(/\s+/).filter(Boolean),
   l=rows.filter(function(d){return (st.brand==='all'||d.brand_slug===st.brand)&&(st.gender==='all'||d.gender===st.gender)&&q.every(function(w){return nrm(d.title).indexOf(w)>-1})});
   if(st.sort==='price')l=l.slice().sort(function(a,b){return a.price-b.price});if(st.sort==='price-desc')l=l.slice().sort(function(a,b){return b.price-a.price});
-  g.innerHTML=l.slice(0,st.n).map(card).join('');count.textContent=recommendations?'0 matches': 'Showing '+Math.min(st.n,l.length).toLocaleString('en-US')+' of '+l.length.toLocaleString('en-US')+' deals';
+  g.innerHTML=l.slice(0,st.n).map(card).join('');count.textContent=!l.length?'0 matches': 'Showing '+Math.min(st.n,l.length).toLocaleString('en-US')+' of '+l.length.toLocaleString('en-US')+' deals';
   empty.hidden=l.length>0||(ps&&!ps.hidden);more.hidden=st.n>=l.length})}
  fb.addEventListener('change',function(){st.brand=fb.value;st.n=20;draw()});
  fg.addEventListener('change',function(){st.gender=fg.value;st.n=20;draw()});
@@ -138,7 +138,7 @@ if(grid){
  function draw(){load(function(){var q=nrm(st.q).split(/\s+/).filter(Boolean),
   l=rows.filter(function(d){return (st.gender==='all'||d.gender===st.gender)&&q.every(function(w){return nrm(d.title).indexOf(w)>-1})});
   if(st.sort==='price')l=l.slice().sort(function(a,b){return a.price-b.price});if(st.sort==='price-desc')l=l.slice().sort(function(a,b){return b.price-a.price});
-  g.innerHTML=l.slice(0,st.n).map(card).join('');count.textContent=recommendations?'0 matches': 'Showing '+Math.min(st.n,l.length).toLocaleString('en-US')+' of '+l.length.toLocaleString('en-US')+' deals';
+  g.innerHTML=l.slice(0,st.n).map(card).join('');count.textContent=!l.length?'0 matches': 'Showing '+Math.min(st.n,l.length).toLocaleString('en-US')+' of '+l.length.toLocaleString('en-US')+' deals';
   empty.hidden=l.length>0;more.hidden=st.n>=l.length})}
  if(more)more.addEventListener('click',function(){st.n+=step;draw()});
  fg.addEventListener('change',function(){st.gender=fg.value;st.n=step*2;draw()});
