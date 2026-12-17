@@ -116,7 +116,7 @@
   </url>
   <url>
     <loc>https://halfornothing.com/blog.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -590,7 +590,7 @@
   </url>
   <url>
     <loc>https://halfornothing.com/blog/author/dann-nazario.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>
   </url>
@@ -614,7 +614,7 @@
   </url>
   <url>
     <loc>https://halfornothing.com/blog/category/buying-guides.html</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.4</priority>
   </url>
@@ -623,5 +623,11 @@
     <lastmod>2026-09-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://halfornothing.com/blog/kitten-heels-holiday-parties.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
   </url>
 </urlset>
