@@ -1763,6 +1763,7 @@ html[data-theme=dark] .info-lede{color:#c9c6bd}
   const q = $("#query"),
     dialog = $("dialog"),
     sort = $(".sort"),
+    discountSort = sort.options[1],
     grid = $("#deal-grid"),
     follow = $("#follow"),
     gender = $("#gender");
@@ -2202,6 +2203,8 @@ html[data-theme=dark] .info-lede{color:#c9c6bd}
       !shared && !onlyNew && !Object.keys(refine).length;
     const pool = [...available.values()].filter(x => fresh(x) && matches(x, spec) &&
       (!unfiltered || !heroIds.includes(x.id)) && (!onlyNew || isNew(x)));
+    discountSort.disabled = mode === "Amazon Picks" && !pool.length;
+    if (discountSort.disabled && discountSort.selected) sort.selectedIndex = 0;
     if (onlyNew && !sort.selectedIndex) {
       const searches = follows.map(f => JSON.parse(f));
       const preferred = new Set(pool.filter(x => searches.some(spec => matches(x, spec))));
@@ -2236,8 +2239,9 @@ html[data-theme=dark] .info-lede{color:#c9c6bd}
         : "";
     const archived = !pool.length && mode === "Amazon Picks" && !sort.selectedIndex
       ? archive.filter(x => matches(x, spec)) : [];
-    if (archived.length)
-      $("#status").textContent = "Showing Amazon Picks. Check current prices and availability on Amazon.";
+    if (discountSort.disabled)
+      $("#status").textContent += "No verified Amazon discounts available for these results." +
+        (archived.length ? " Check current prices and availability on Amazon." : "");
     grid.innerHTML =
       pool.slice(0, limit).map(tile).join("") ||
       archived.slice(0, limit).map(archiveTile).join("") ||
