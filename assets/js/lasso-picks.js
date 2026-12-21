@@ -74,6 +74,18 @@
         priceEl.dataset.pkEnriched = "1";
         var listPrice = wrap.getAttribute("data-list-price");
         var pct = wrap.getAttribute("data-discount-pct");
+        // Lasso can lag Amazon for days. While the Creators API is locked, the
+        // price from our last check (CamelCamelCamel or Amazon, under 7 days
+        // old, see tools/camel_prices.py) wins over Lasso's (Che, 2026-12-21).
+        var checked = wrap.getAttribute("data-price");
+        var priceText = document.createTreeWalker(priceEl, NodeFilter.SHOW_TEXT);
+        var node;
+        while (checked && (node = priceText.nextNode())) {
+          if (/\$\s*[\d,.]+/.test(node.nodeValue)) {
+            node.nodeValue = node.nodeValue.replace(/\$\s*[\d,]+(\.\d+)?/, "$$" + Number(checked).toLocaleString("en-US", {minimumFractionDigits: 2, maximumFractionDigits: 2}));
+            break;
+          }
+        }
         // The pill must describe the price printed right next to it. Lasso
         // fetches Amazon on its own and can show a different price than the
         // one we verified, so the % comes from the shown price, and under
