@@ -2716,7 +2716,13 @@ html[data-theme="dark"] .blog-redesign .featured-image{background:#e8e1d5}
 
 .prose.lay-mag.lay .bs-cover img{object-fit:contain;height:auto;box-shadow:none}
 .prose.lay-mag.lay figure.post-img{float:none;width:auto;max-width:100%;margin:32px auto;background:transparent;padding:0}
-.prose.lay-mag.lay figure.post-img img{max-width:100%;height:auto;object-fit:contain;border-radius:0}
+.prose.lay-mag.lay figure.post-img img{max-width:100%;width:auto;height:auto;max-height:400px;object-fit:contain;border-radius:0}
+.prose.lay-mag.lay figure.post-img{width:fit-content;max-width:min(100%,720px)}
+.prose.lay-mag.lay .post-shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(0,240px));gap:14px;margin:18px 0 22px}
+.prose.lay-mag.lay .post-shots figure.post-img{width:auto;max-width:none;margin:0}
+.prose.lay-mag.lay .post-shots figure.post-img img{width:100%;aspect-ratio:1;max-height:none;background:#fff}
+.prose.lay-mag.lay .post-shots figcaption{display:none}
+@media(max-width:640px){.prose.lay-mag.lay .post-shots{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}}
 .prose.lay-mag.lay .mg-head:not(:has(.mg-head-img)){grid-template-columns:1fr}
 .prose.lay-mag.lay .mg-head:not(:has(.mg-head-img)) .mg-dek{max-width:65ch}
 .prose.lay-mag.lay .mg-head:not(:has(.mg-head-img)) .mg-stats{grid-template-columns:repeat(auto-fit,minmax(120px,1fr))}
