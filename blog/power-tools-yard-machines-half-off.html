@@ -83,8 +83,8 @@ h2{border-top:0!important}h2::before{content:'';display:block;width:56px;height:
 /* The reference placeholders are replaced by the actual vendor cards. */
 .g3 .cell{min-width:0}
 .cell>.picks-page-grid-lasso{min-width:0;width:100%;margin:auto 0 0!important}
-.cell .pick-lasso-cat,.cell .pick-menu-wrap{display:none}
-.cell .pick-lasso{min-width:0}
+.cell .pick-lasso-cat{display:none}
+.cell .pick-lasso{min-width:0;position:relative}
 .cell .lasso-embed img{max-width:100%;height:auto}
 .reference-trial{margin-top:34px;font-size:14px}
 /* Lasso's Flow template assumes a wide container. Stack its own photo,
@@ -100,6 +100,19 @@ h2{border-top:0!important}h2::before{content:'';display:block;width:56px;height:
 .cell .embed-lasso-button-1{align-self:center;order:3;margin-bottom:8px!important}
 .cell .embed-lasso-price .price-was{margin-left:6px;color:#666;text-decoration:line-through}
 .cell .embed-lasso-price .pct-pill{margin-left:6px;color:#96300f;font-weight:700}
+
+/* The reference has its own stylesheet. Keep the shared card menu collapsed
+   until interaction.js opens it, with the Share list inside the dropdown. */
+.cell .over-menu{position:absolute;top:8px;right:8px;z-index:2}
+.cell .over-menu.active{z-index:20}
+.cell .dots{width:36px;height:36px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);font:inherit;font-size:20px;line-height:1;cursor:pointer}
+.cell .over-menu .dropdown,.cell .over-menu .subdrop{display:none}
+.cell .over-menu.active .dropdown{display:block;position:absolute;top:calc(100% + 4px);right:0;width:180px;background:#fff;border:1px solid var(--line);border-radius:8px;box-shadow:0 4px 12px rgb(0 0 0 / 12%)}
+.cell .over-menu.active .has-sub.open .subdrop{display:block;background:var(--bg)}
+.cell .over-menu .dropdown a,.cell .over-menu .dropdown button{display:block;width:100%;padding:9px 12px;background:none;border:0;color:var(--ink);font:inherit;text-align:left;text-decoration:none;cursor:pointer}
+.cell .over-menu .subdrop button{padding-left:24px}
+.cell .over-menu .dropdown a:hover,.cell .over-menu .dropdown button:hover{background:var(--bg);color:var(--o)}
+.cell .over-menu :is(a,button):focus-visible{outline:2px solid var(--o);outline-offset:-2px}
 </style></head><body><main class="wrap"><div class="top"><a href="/"><svg viewbox="0 0 640 140" xmlns="http://www.w3.org/2000/svg">
 <g transform="translate(16,22) scale(3)"><path d="M2 2h26L2 28z" fill="#D93A12"></path><path d="M30 4v26H4z" fill="none" stroke="#D93A12" stroke-linejoin="round" stroke-width="2.6"></path></g>
 <text fill="#1a1a1a" font-family="Arial, Helvetica, sans-serif" font-size="52" font-weight="900" x="150" y="78">HALF <tspan fill="#666666" font-size="30" font-style="italic" font-weight="400">or</tspan> <tspan fill="none" stroke="#1a1a1a" stroke-width="1.6">NOTHING</tspan></text>
@@ -120,4 +133,4 @@ h2{border-top:0!important}h2::before{content:'';display:block;width:56px;height:
   fixDestination();
   new MutationObserver(fixDestination).observe(card, {subtree: true, childList: true});
 })();
-</script></body></html>
+</script><script defer="" src="/assets/js/interaction.js?v=1ba9752279"></script></body></html>

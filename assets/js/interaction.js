@@ -17,7 +17,9 @@
     var navBtn = document.getElementById('navBtn');
     if (navBtn) navBtn.setAttribute('aria-expanded', 'false');
   }
-  document.addEventListener('click', closeAll);
+  document.addEventListener('click', function(e){
+    if (!e.target.closest('.over-menu')) closeAll();
+  });
   // Escape closes whatever is open, the behaviour every menu widget is
   // expected to have and the only way out for a keyboard user.
   document.addEventListener('keydown', function(e){
