@@ -5225,3 +5225,4 @@ html:has(.si-root),html:has(.si-root) body{overflow-x:hidden}
 .prose.lay-mag.lay.magazine-v2 :is(.snr,.sqc,.bfb) .pick-api .api-title{color:#1a1a1a}
 .prose.lay-mag.lay.magazine-v2 :is(.snr,.sqc,.bfb) :is(.api-btn,.compare-card .cta){color:#fff}
 .prose.lay-mag.lay.magazine-v2 :is(.snr,.sqc,.bfb) .pick-api{width:100%;flex:none;box-sizing:border-box}
+.prose.lay-mag.lay.magazine-v2 :is(.snr,.sqc,.bfb) .picks-page-grid-lasso{grid-template-columns:minmax(0,1fr)}
