@@ -34,6 +34,8 @@ Not a fit for: general product search or price comparison (only items that alrea
 - [About](https://halfornothing.com/about.html)
 - [Blog](https://halfornothing.com/blog.html)
 - [Contact](https://halfornothing.com/contact.html)
+- [Privacy](https://halfornothing.com/privacy.html)
+- [Terms of Use](https://halfornothing.com/terms.html)
 
 ## Blog posts
 
