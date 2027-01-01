@@ -1,6 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://halfornothing.com/blog/new-year-new-frames-sunglasses.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://halfornothing.com/blog/three-refurbished-gems.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
@@ -506,7 +512,7 @@
   </url>
   <url>
     <loc>https://halfornothing.com/blog/author/dann-nazario.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>
   </url>
@@ -518,7 +524,7 @@
   </url>
   <url>
     <loc>https://halfornothing.com/blog/category/brand-category-guides.html</loc>
-    <lastmod>2026-11-15</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.4</priority>
   </url>
